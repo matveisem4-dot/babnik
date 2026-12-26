@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">The Last Front</string>
+    <string name="menu_title">THE LAST FRONT</string>
+    <string name="menu_tagline">Выберите кампанию для продолжения или новой истории</string>
+    <string name="ww2_title">WORLD WAR II — EASTERN FRONT</string>
+    <string name="ww2_subtitle">История людей, прошедших через самую тяжёлую войну</string>
+    <string name="morozov_title">Кампания Алексея Морозова</string>
+    <string name="morozov_subtitle">Регион: Каменский · Существующий сюжет и сохранения сохранены</string>
+    <string name="nav_map">Карта</string>
+    <string name="nav_quests">Задания</string>
+    <string name="nav_vehicles">Техника</string>
+    <string name="nav_characters">Люди</string>
+    <string name="nav_archive">Архив</string>
+    <string name="nav_hero">Герой</string>
+    <string name="nav_journal">Журнал</string>
+    <string name="nav_inventory">Снаряжение</string>
+    <string name="nav_menu">Меню</string>
+    <string name="action_continue">Продолжить</string>
+    <string name="action_start_new">Начать заново</string>
+    <string name="action_close">Закрыть</string>
+    <string name="action_travel">Отправиться</string>
+    <string name="action_drive">Выехать на маршрут</string>
+    <string name="action_inspect">Изучить</string>
+    <string name="action_complete">Выполнить</string>
+    <string name="action_back_to_menu">К выбору кампаний</string>
+    <string name="cd_campaign_map">Интерактивная тактическая карта</string>
+    <string name="cd_hero_portrait">Портрет главного героя</string>
+    <string name="cd_tank_column">Советская техника: КВ-2 и Т-34</string>
+    <string name="cd_morozov_banner">Каменский рубеж — Алексей Морозов</string>
+    <string name="cd_back">Назад</string>
+    <string name="cd_close">Закрыть</string>
+    <string name="cd_save_indicator">Сохранено локально</string>
+    <string name="legend_title">ЛЕГЕНДА</string>
+    <string name="history_notice">Исторический контекст: кампания основана на реальных событиях Восточного фронта (1941–1944 гг.). Персонажи и сюжетные эпизоды вымышлены и посвящены мужеству и судьбам людей.</string>
+</resources>
