@@ -1,0 +1,11 @@
+Model Information:
+* title:	Old-[X]-Tank-[#3]
+* source:	https://sketchfab.com/3d-models/old-x-tank-3-3d0d806059434aa88166d6ec9bb7dc1c
+* author:	-X-ScornGames (https://sketchfab.com/XX-XX)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Old-[X]-Tank-[#3]" (https://sketchfab.com/3d-models/old-x-tank-3-3d0d806059434aa88166d6ec9bb7dc1c) by -X-ScornGames (https://sketchfab.com/XX-XX) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
