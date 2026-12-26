@@ -55,8 +55,14 @@ jobs:
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v4
 
-      - name: Verify latest code and bundled 3D models
+      - name: Verify latest code and clean stale legacy files
         run: |
+          rm -rf \
+            app/src/main/java/com/example/data \
+            app/src/main/java/com/example/shooter \
+            app/src/main/java/com/example/ui/components \
+            app/src/main/java/com/example/ui/screens \
+            app/src/main/java/com/example/ui/MainViewModel.kt
           test -f app/src/main/java/com/example/lastfront/engine/graphics/LastFrontRenderer.kt
           test -d app/src/main/assets/factory
           test -d app/src/main/assets/models/ppsh
