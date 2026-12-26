@@ -1,0 +1,6 @@
+{
+  "name": "The Last Front",
+  "description": "Две кампании: «Каменский рубеж» Алексея Морозова и историческое расширение WORLD WAR II — EASTERN FRONT с картой, техникой, заданиями и архивом.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
