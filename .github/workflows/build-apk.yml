@@ -55,6 +55,14 @@ jobs:
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v4
 
+      - name: Verify latest code and bundled 3D models
+        run: |
+          test -f app/src/main/java/com/example/lastfront/engine/graphics/LastFrontRenderer.kt
+          test -d app/src/main/assets/factory
+          test -d app/src/main/assets/models/ppsh
+          echo "Bundled 3D model folders:"
+          ls -1 app/src/main/assets/models
+
       - name: Build Debug APK
         run: ./gradlew :app:assembleDebug --no-daemon --stacktrace
 

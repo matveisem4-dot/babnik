@@ -22,6 +22,6 @@ dependencyResolutionManagement {
   }
 }
 
-rootProject.name = "The Last Front"
+rootProject.name = "Последний Фронт"
 
 include(":app")
