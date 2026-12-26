@@ -1,0 +1,11 @@
+Model Information:
+* title:	Grain Searchlight Building
+* source:	https://sketchfab.com/3d-models/grain-searchlight-building-51388ba25fdd4582bf5979943280d098
+* author:	artfletch (https://sketchfab.com/artfletch)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Grain Searchlight Building" (https://sketchfab.com/3d-models/grain-searchlight-building-51388ba25fdd4582bf5979943280d098) by artfletch (https://sketchfab.com/artfletch) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
