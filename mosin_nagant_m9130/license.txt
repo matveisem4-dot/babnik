@@ -1,0 +1,11 @@
+Model Information:
+* title:	Mosin Nagant M91/30
+* source:	https://sketchfab.com/3d-models/mosin-nagant-m9130-6581c829b4b44666948b0637dac69e01
+* author:	iCreep #laCêpe (https://sketchfab.com/iCreeplaCrepe)
+
+Model License:
+* license type:	CC-BY-NC-4.0 (http://creativecommons.org/licenses/by-nc/4.0/)
+* requirements:	Author must be credited. No commercial use.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Mosin Nagant M91/30" (https://sketchfab.com/3d-models/mosin-nagant-m9130-6581c829b4b44666948b0637dac69e01) by iCreep #laCêpe (https://sketchfab.com/iCreeplaCrepe) licensed under CC-BY-NC-4.0 (http://creativecommons.org/licenses/by-nc/4.0/)

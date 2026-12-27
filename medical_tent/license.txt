@@ -1,0 +1,11 @@
+Model Information:
+* title:	Medical Tent
+* source:	https://sketchfab.com/3d-models/medical-tent-6f00cbd2cfd54743bad4c056d04ba236
+* author:	Aidan Callaghan (https://sketchfab.com/aidancallaghan)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Medical Tent" (https://sketchfab.com/3d-models/medical-tent-6f00cbd2cfd54743bad4c056d04ba236) by Aidan Callaghan (https://sketchfab.com/aidancallaghan) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

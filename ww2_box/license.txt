@@ -1,0 +1,11 @@
+Model Information:
+* title:	WW2 box
+* source:	https://sketchfab.com/3d-models/ww2-box-31c9dc2fab774fda89701a66d6773f4b
+* author:	BarnusModels (https://sketchfab.com/barnusmodels)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "WW2 box" (https://sketchfab.com/3d-models/ww2-box-31c9dc2fab774fda89701a66d6773f4b) by BarnusModels (https://sketchfab.com/barnusmodels) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
