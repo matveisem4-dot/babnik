@@ -1,0 +1,11 @@
+Model Information:
+* title:	railway station
+* source:	https://sketchfab.com/3d-models/railway-station-8dc6346464044ad3be71b47f072e4a34
+* author:	Igor Tretyakov (https://sketchfab.com/vdv77)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "railway station" (https://sketchfab.com/3d-models/railway-station-8dc6346464044ad3be71b47f072e4a34) by Igor Tretyakov (https://sketchfab.com/vdv77) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

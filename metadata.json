@@ -1,0 +1,6 @@
+{
+  "name": "Последний Фронт",
+  "description": "Военный 3D-шутер от первого лица (FPS) о событиях 1944 года: сюжетная кампания, аутентичное оружие и техника, бои с пехотой и танками, озвучка и миссии.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

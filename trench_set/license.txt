@@ -1,0 +1,11 @@
+Model Information:
+* title:	Trench set
+* source:	https://sketchfab.com/3d-models/trench-set-f91624a4e7bd4832ba06f8f7f3ff45e5
+* author:	Richi_n12 (https://sketchfab.com/Richi11)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Trench set" (https://sketchfab.com/3d-models/trench-set-f91624a4e7bd4832ba06f8f7f3ff45e5) by Richi_n12 (https://sketchfab.com/Richi11) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
